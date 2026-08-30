@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "video_path": "/Users/kartik/Desktop/auto-caption-system/backend/storage/uploads/f73eabbc.mp4",
+  "audio_path": "storage/audio/f73eabbc.wav",
+  "timeline_path": "storage/timeline/f73eabbc_timeline.json",
+  "ass_path": "storage/subtitles/f73eabbc_capcut.ass",
+  "final_video_path": "/Users/kartik/Desktop/auto-caption-system/backend/storage/exports/f73eabbc_capcut_captioned.mp4",
+  "language": "hi",
+  "language_probability": 0.983,
+  "caption_language": "auto",
+  "asr": {
+    "model": "small",
+    "detected_language": "hi",
+    "language_probability": 0.983
+  },
+  "raw_word_count": 436,
+  "validated_word_count": 436,
+  "repeated_word_cleanup": "disabled",
+  "duration": 188.174,
+  "total_words": 436,
+  "total_sentences": 21,
+  "total_captions": 87,
+  "processing_time_seconds": 86.89,
+  "created_at": "2026-08-28T00:56:17.037225"
+}
